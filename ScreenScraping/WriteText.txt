@@ -1,0 +1,3 @@
+In the Windows 10 Pro Insider Preview, you can add a seemingly unlimited number of virtual desktops quickly and easily, thanks to the new Task View pane. 
+Unfortunately, Windows 10’s multiple desktop functionality is still very limited — you can’t drag and drop programs between different screens, you can’t change 
+the wallpaper for individual desktops, and you can’t quickly jump to a particular screen without cycling through all of your open screens. 
